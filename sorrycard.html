@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Am Sorry 💗</title>
+
+    <style>
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: "Segoe UI", sans-serif;
+            background: linear-gradient(135deg, #ffe4ec, #ffd1dc);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 15px;
+        }
+
+        .container {
+            background: #fff0f5;
+            width: 100%;
+            max-width: 720px;
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+            text-align: center;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: clamp(30px, 5vw, 42px);
+            margin-bottom: 12px;
+        }
+
+        .subtext {
+            color: #555;
+            font-size: clamp(14px, 3.5vw, 16px);
+            line-height: 1.8;
+            margin-bottom: 25px;
+        }
+
+        .play-btn {
+            background: #ff6f91;
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            font-size: 16px;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .play-btn:hover {
+            background: #ff4f7a;
+        }
+
+        audio {
+            margin-top: 15px;
+            width: 100%;
+            display: none;
+        }
+
+        .after-audio {
+            margin-top: 30px;
+            color: #444;
+            font-size: clamp(16px, 4vw, 18px);
+            font-style: italic;
+        }
+
+        .question {
+            margin-top: 35px;
+            font-size: clamp(16px, 4vw, 18px);
+            color: #333;
+            font-weight: 500;
+        }
+
+        .options {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 12px;
+        }
+
+        .wa-btn {
+            background: white;
+            border: 1.5px solid #ff8fab;
+            border-radius: 20px;
+            padding: 12px;
+            font-size: clamp(14px, 3.5vw, 16px);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .wa-btn:hover {
+            background: #ffe3ed;
+        }
+
+        .quote {
+            margin-top: 40px;
+            padding-top: 25px;
+            border-top: 1px solid #ffc1d6;
+            font-size: clamp(14px, 3.5vw, 16px);
+            color: #b03060;
+            line-height: 1.7;
+            font-weight: 500;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>I Am Sorry</h1>
+
+    <p class="subtext">
+        bhaiii I know I made a mistake today but I just can't let it go away.bhaiii mai nhi so skti yeh jaante hue ki i dissappointed you today. mne hi situation ko acche se handle nhi kiya <br>
+        You matter… your peace matters. so i couldnt let you sleep with a heavy heart too knowing ki i fucked your mood today.<br><br>
+        Ik this can't undo my doings or mai yu bhi nhi krri ki wow mne glti kri toh bss usko validate krne k liye kuch krdeti hu or baat khtm hojaegi. i am doing this because i want things to be good between us all the time and aapka still merse naaraz rehna or thik rehna would be your choice but i will always give my efforts.mai aaj ki galti thik na kr sku  but doesn't mean I will not even try.<br>
+        So here is a small gesture to show that I am guilty of my actions
+        and I would do my best to make things alright.
+    </p>
+
+    <button id="playBtn" class="play-btn">
+  Click to play recording
+</button>
+
+<audio id="myAudio">
+  <source src="audio.mp3" type="audio/mpeg">
+  Your browser does not support audio.
+</audio>
+
+    <p class="after-audio">
+        sorry, would never ever ever ever ever repeat this again
+    </p>
+
+    <div class="question">
+        How much have you forgiven me?( chhoti si bakchodi hai but reply whatsapp pe zroor dena taaki mujhe idea lg jaye ki are you okay with me or not ..now see the options below)<br>
+        <small>Reply with the corresponding emoji on WhatsApp pleaseeeeee...will wait for the emoji:)</small>
+    </div>
+
+    <div class="options">
+        <button class="wa-btn" onclick="sendWA('🙂 Not forgiven at all')">
+            🙂 Not forgiven at all
+        </button>
+
+        <button class="wa-btn" onclick="sendWA('🫠 Will think about it as you disappointed this time')">
+            🫠 Will think about it as you disappointed this time
+        </button>
+
+        <button class="wa-btn" onclick="sendWA('🥲 Halfway there')">
+            🥲 Halfway there
+        </button>
+
+        <button class="wa-btn" onclick="sendWA('🫶 Absolutely forgiven, we are perfect together')">
+            🫶 Absolutely forgiven, we are perfect together
+        </button>
+    </div>
+
+    <div class="quote">
+        “You are the most prominent since the day I found you —
+        that was 4 August — and as of today you are prominent for 5 months.<br>
+        HAPPY BIRTHDAY SOFTYYY 💗<br>
+        ADORE YOU SOOO MUCHH 🫶”
+    </div>
+
+</div>
+
+<script>
+    function playAudio() {
+        const audio = document.getElementById("audio");
+        audio.style.display = "block";
+        audio.play();
+    }
+
+    function sendWA(message) {
+        const phone = ""; // OPTIONAL: add phone number like 91XXXXXXXXXX
+        const url = phone
+            ? `https://wa.me/${phone}?text=${encodeURIComponent(message)}`
+            : `https://wa.me/?text=${encodeURIComponent(message)}`;
+        window.open(url, "_blank");
+    }
+</script>
+<script>
+  const btn = document.getElementById("playBtn");
+  const audio = document.getElementById("myAudio");
+
+  btn.addEventListener("click", () => {
+    audio.play()
+      .then(() => {
+        btn.innerText = "Playing… 💗";
+      })
+      .catch(err => {
+        alert("Audio error: " + err);
+      });
+  });
+</script>
+
+</body>
+</html>
